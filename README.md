@@ -14,5 +14,4 @@ A simple Weather Application that allows users to search for a city and view its
 - JavaScript
 - OpenWeatherMap API
 
-### Author
-**Lidiya Mitiku**
+
